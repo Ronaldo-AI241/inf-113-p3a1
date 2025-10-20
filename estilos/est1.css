@@ -1,0 +1,26 @@
+*{margin: 0px; padding: 0px;} 
+.padre{
+    background-color: dodgerblue;
+    padding: 5px;
+    margin: 5px;
+    height: 550px;
+}
+.titulo{
+    background-color: aqua;
+    margin: 5px;
+    height: 15%;
+}
+.titulo li{
+    display: inline;
+    text-decoration: none;
+}
+.contenido{
+    background-color: cornflowerblue;
+    margin: 5px;
+    height: 70%;
+}
+.pie{
+    background-color: darkcyan;
+    margin: 5px;
+    height: 10%;
+}
